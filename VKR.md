@@ -45,5 +45,5 @@
 * ![ER-диаграмма ролей](https://github.com/GlazunovN/GlazunovN.github.io/blob/master/PlantUML2.txt)<br>
 ![](http://www.plantuml.com/plantuml/png/VOyzJWCn48Nhp2cixTDGKoIXeKP2r6PjiLRyWyQxeW0AeA20E_3J8qM8Y8MmS8NnZJ2s4Mb8CTgTzxxncvdubcFR6Gr-hkmnHsvOhRdtx1H6CrxFZz1rLkmuxP0TDAgLC9eYkfEip7H48kXGI5oNpY6_ikUqPDopYkxfarRXjW8ercvdkDqgPhYYzmWynte95-7ovuybwOE-Q443zTHNPN8gZB8R1glrXCpT9V-QUXfe6Mi8D_JsRy2-b-ZBO5wRNbF88WOiQKKzeoTweCSA85suVJOUbuC0yZTfUTKC_J6iC0d9OG2D4f8PQGvZbvjQOQtbhz4sJdYOI2iwexy1)
 
-*![ER-диаграмма модулей](https://github.com/GlazunovN/GlazunovN.github.io/blob/master/PlantUML3.txt)<br>
+*![ER-диаграмма модулей](hhttps://github.com/GlazunovN/GlazunovN.github.io/blob/master/PlantUML3.txt)<br>
 ![](http://www.plantuml.com/plantuml/png/NP2zJiCm58NdtgUmklSD6FeZ8NL0J8Wv91QDwjZ8JiG0I9Gk39MGM6200PYHegeLFrNJLpX-8vBOgLgsd7C-ttjkkYODT9ebWimubXU13X8MYi0OTaMjVX2EpxNAP3HGGcbsEefJJgsUrkhIENrH8YMeTCJrhdL3RigHYZB13GiCQ-C51HPsYfMTjOayCPGkVCJQJksTlSKIQwpnZP-sHuwpTCjWQU-RrCU7iH0kVqAE3GgiAgASDMFun1lUj-X0oLGhJtzWKsxBCIyBFUpH3kw58JU--YjoEwdR5Sta1OhQccB3yFllxOdXxk6pdRXATeOl59WZtoz6_XSTN7SwR2XtPNKuqL1Mt_MLHALJgUQGHlkkZQpM4utYYBE49sTS6oV2M8U2Dq4wKf6XBfTHbeW_)
